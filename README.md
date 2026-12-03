@@ -50,7 +50,17 @@ Sistema web que diseñé, desarrollé y mantengo para **Taller Naval Angulo** (P
 
 ## Capturas
 
-*(Próximamente, con datos ficticios.)*
+Pantallas de la versión V13.1 con **datos ficticios** (personas, montos y obras de ejemplo).
+
+![Portada: panel Hoy en escritorio y celular](docs/capturas/01_portada.png)
+
+![Reloj facial Hikvision: sincronización y entradas y salidas calculadas](docs/capturas/02_reloj_facial.png)
+
+![Quincena: horas, extras y estimado a pagar](docs/capturas/03_quincena.png)
+
+![Legajos y control de documentación por trabajador](docs/capturas/04_legajos_documentacion.png)
+
+![Economía de la obra: costos, resultado, facturado y cobrado](docs/capturas/05_economia_obra.png)
 
 ---
 
